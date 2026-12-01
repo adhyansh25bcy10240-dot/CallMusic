@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Main configuration file of the Android application -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Allows the app to change audio settings, such as routing audio to the earpiece -->
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+
+    <!-- Keeps the device awake while the app is performing audio-related tasks -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+
+    <!-- Contains the basic information and settings of the application -->
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Earpiece Player"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.DayNight.NoActionBar">
+
+        <!-- Main screen of the app that opens when the user launches it -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:screenOrientation="portrait">
+
+            <!-- Defines this activity as the starting point of the application -->
+            <intent-filter>
+
+                <!-- Tells Android that this is the main activity -->
+                <action android:name="android.intent.action.MAIN" />
+
+                <!-- Makes the app appear in the device's app launcher -->
+                <category android:name="android.intent.category.LAUNCHER" />
+
+            </intent-filter>
+        </activity>
+
+    </application>
+
+</manifest>
