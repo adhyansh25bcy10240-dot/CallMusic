@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!-- Main layout of the app, where all the UI elements are placed -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <!-- Displays the name of the currently selected audio file -->
+    <TextView
+        android:id="@+id/tvSongName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="48dp"
+        android:gravity="center"
+        android:text="No Track Selected"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <!-- Button used to browse and select an audio file -->
+    <Button
+        android:id="@+id/btnSelect"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#2C2C2C"
+        android:text="Select Audio"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+
+    <!-- Button used to play or pause the selected audio -->
+    <!-- It stays disabled until an audio file is selected -->
+    <Button
+        android:id="@+id/btnPlayPause"
+        android:layout_width="220dp"
+        android:layout_height="60dp"
+        android:backgroundTint="#1DB954"
+        android:enabled="false"
+        android:text="Play"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp" />
+
+</LinearLayout>
